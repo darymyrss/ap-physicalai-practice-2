@@ -1,0 +1,6 @@
+experiment,mean_reward,mean_episode_length,value_loss,surrogate_loss,entropy,policy_std,ep_gripper_box,ep_box_target,ep_robot_target_qpos,ep_no_floor_collision
+baseline,1382.625,150.0,46.9114,-0.0045,-23.3235,4.8173,0.8957,0.7356,0.3702,0.9906
+max_iters_500,1267.4934,149.89,111.9026,-0.0015,-18.1097,2.5758,0.8952,0.4779,0.4002,0.9839
+box_target_strong,1034.8304,150.0,27.5073,-0.0046,-32.1996,13.6648,0.9088,0.0753,0.3,0.9743
+qpos_strong,4537.3438,150.0,0.1862,0.0056,-1.012,0.5533,0.0418,0.0001,0.9956,1.0
+gripper_box_0,82.2133,150.0,0.0,0.0071,-4.0335,0.5468,0.0418,0.0,0.9948,1.0
